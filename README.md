@@ -35,7 +35,9 @@ Scientific Graphics Program Synthesis via Dual Self-Consistency Reinforcement Le
 </p>
 
 🎉🎉🎉 [2026/06] SciTikZ is accepted by ACM MM 2026 (Oral)!
+<br>
 🏆🏆🏆 [2026/11] SciTikZ won the Best Paper Award at ACM MM 2026! 
+
 ## 📌Introduction
 
 This repository provides the implementation, data processing, training, and evaluation code for **SciTikZ**, a framework for synthesizing executable LaTeX/TikZ code from scientific graphics images.
