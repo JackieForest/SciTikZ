@@ -34,9 +34,9 @@ Scientific Graphics Program Synthesis via Dual Self-Consistency Reinforcement Le
   </a>
 </p>
 
-🎉🎉🎉 [2026/06] SciTikZ is accepted by ACM MM 2026 (Oral)!
-<br>
 🏆🏆🏆 [2026/11] SciTikZ won the Best Paper Award at ACM MM 2026! 
+<br>
+🎉🎉🎉 [2026/06] SciTikZ is accepted by ACM MM 2026 (Oral)!
 
 ## 📌Introduction
 
